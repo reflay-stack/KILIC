@@ -1,0 +1,6 @@
+{
+  "name": "KILIC Électricité - Électricien Thonon-les-Bains",
+  "description": "Site web officiel et service de dépannage 24/7 pour KILIC Électricité à Thonon-les-Bains et dans le Chablais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
