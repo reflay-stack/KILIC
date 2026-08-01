@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
 import { ServicesSection } from './components/ServicesSection';
+import { EmblemSection } from './components/EmblemSection';
 import { InterventionZoneSection } from './components/InterventionZoneSection';
 import { ReviewsAndGallerySection } from './components/ReviewsAndGallerySection';
 import { ContactSection } from './components/ContactSection';
@@ -39,13 +40,16 @@ export default function App() {
           onOpenDevisModal={handleOpenDevisModal}
         />
 
-        {/* Section 3: ZONE D'INTERVENTION */}
+        {/* Section 3: NOTRE EMBLÈME & ENGAGEMENT */}
+        <EmblemSection onOpenDevisModal={() => handleOpenDevisModal()} />
+
+        {/* Section 4: ZONE D'INTERVENTION */}
         <InterventionZoneSection />
 
-        {/* Section 4: AVIS CLIENTS & RÉALISATIONS */}
+        {/* Section 5: AVIS CLIENTS & RÉALISATIONS */}
         <ReviewsAndGallerySection />
 
-        {/* Section 5: CONTACT & DEMANDE DE DEVIS */}
+        {/* Section 6: CONTACT & DEMANDE DE DEVIS */}
         <ContactSection initialServiceType={selectedServiceForDevis} />
       </main>
 

@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Phone, Clock, ShieldCheck, CheckCircle2, Zap, FileText, ArrowRight, Award, MapPin, Sparkles, AlertTriangle } from 'lucide-react';
 import { COMPANY_INFO } from '../data/content';
+import heroImage from '../assets/images/regenerated_image_1785581200898.jpg';
 
 interface HeroSectionProps {
   onOpenDevisModal: (serviceType?: string) => void;
@@ -131,7 +132,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenDevisModal }) =>
             <div className="relative rounded-3xl overflow-hidden border border-slate-700 shadow-2xl group">
               <div className="h-48 sm:h-56 relative overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1000&q=80" 
+                  src={heroImage} 
                   alt="Électricien professionnel au travail sur un tableau électrique à Thonon-les-Bains"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
