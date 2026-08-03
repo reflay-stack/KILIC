@@ -7,7 +7,7 @@ export const COMPANY_INFO = {
   phone: '06 27 69 01 70',
   phoneFormatted: '06 27 69 01 70',
   phoneRaw: '0627690170',
-  email: 'contact@kilicelectricite.fr',
+  email: 'yunus.kilic@orange.fr',
   address: '19 Route de Vongy, Bâtiment 16',
   postalCode: '74200',
   city: 'Thonon-les-Bains',
@@ -20,7 +20,7 @@ export const COMPANY_INFO = {
   },
   hoursStandard: 'Lundi au Vendredi : 08h00 - 17h30',
   hoursEmergency: 'Dépannage d\'urgence : 24h/24 & 7j/7',
-  siret: '892 410 923 00018',
+  siret: '877 577 718 00027',
   insurance: 'Garantie Décennale AXA Assurance France',
   norm: 'NF C 15-100 & Certification IRVE',
 };
@@ -191,6 +191,8 @@ export function getStructuredDataSchema() {
     'description': 'Service d\'électricité générale, rénovation aux normes NF C 15-100 et dépannage d\'urgence 24/7 à Thonon-les-Bains et dans le Chablais.',
     'url': 'https://kilicelectricite.fr',
     'telephone': COMPANY_INFO.phoneRaw,
+    'vatID': 'FR87757771800027',
+    'iso6523Code': '87757771800027',
     'priceRange': '€€',
     'image': 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80',
     'address': {
